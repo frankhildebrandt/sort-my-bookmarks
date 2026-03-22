@@ -1,0 +1,48 @@
+---
+title: sort-my-bookmarks
+description: User and developer documentation for installing, configuring, and extending the extension.
+template: splash
+hero:
+  tagline: Sort browser bookmarks with AI while keeping low-confidence decisions reviewable.
+  actions:
+    - text: Chrome Download
+      link: https://github.com/frankhildebrandt/sort-my-bookmarks/releases/latest/download/sort-my-bookmarks-chrome.zip
+      icon: download
+    - text: Firefox Download
+      link: https://github.com/frankhildebrandt/sort-my-bookmarks/releases/latest/download/sort-my-bookmarks-firefox.xpi
+      icon: download
+    - text: User Docs
+      link: /en/users/overview/
+      icon: right-arrow
+    - text: Developer Docs
+      link: /en/developers/overview/
+      icon: right-arrow
+---
+
+import { Card, CardGrid } from '@astrojs/starlight/components';
+
+## Start
+
+<CardGrid stagger>
+	<Card title="Users" icon="open-book">
+		Installation, provider setup, review queue handling, and day-to-day workflows.
+	</Card>
+	<Card title="Developers" icon="seti:typescript">
+		Project layout, runtime message flow, provider extensions, and test/build details.
+	</Card>
+	<Card title="Chrome and Firefox" icon="computer">
+		The extension builds separate browser targets into `dist/chrome` and `dist/firefox`.
+	</Card>
+	<Card title="Provider Choice" icon="server">
+		Supports OpenAI, Anthropic, OpenRouter, Azure OpenAI, Ollama, and LM Studio.
+	</Card>
+	<Card title="Safe Decisions" icon="warning">
+		Low-confidence or failed classifications are routed into a review queue instead of being applied blindly.
+	</Card>
+</CardGrid>
+
+## What this documentation covers
+
+The user documentation explains how to install the extension, configure providers, decide on privacy tradeoffs, and work with the review queue.
+
+The developer documentation maps directly to the current codebase structure: `background`, `content`, `popup`, `options`, and the supporting modules in `src/lib/`.

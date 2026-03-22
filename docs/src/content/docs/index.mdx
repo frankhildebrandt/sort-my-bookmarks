@@ -1,0 +1,48 @@
+---
+title: sort-my-bookmarks
+description: Benutzer- und Entwicklerdokumentation für Installation, Einrichtung und Weiterentwicklung der Extension.
+template: splash
+hero:
+  tagline: Browser-Lesezeichen mit AI sortieren, prüfen und nachvollziehbar verwalten.
+  actions:
+    - text: Chrome Download
+      link: https://github.com/frankhildebrandt/sort-my-bookmarks/releases/latest/download/sort-my-bookmarks-chrome.zip
+      icon: download
+    - text: Firefox Download
+      link: https://github.com/frankhildebrandt/sort-my-bookmarks/releases/latest/download/sort-my-bookmarks-firefox.xpi
+      icon: download
+    - text: Benutzerdokumentation
+      link: /users/overview/
+      icon: right-arrow
+    - text: Entwicklerdokumentation
+      link: /developers/overview/
+      icon: right-arrow
+---
+
+import { Card, CardGrid } from '@astrojs/starlight/components';
+
+## Start
+
+<CardGrid stagger>
+	<Card title="Benutzer" icon="open-book">
+		Installation, Provider-Einrichtung, Review-Queue und typische Arbeitsabläufe.
+	</Card>
+	<Card title="Entwickler" icon="seti:typescript">
+		Projektaufbau, Nachrichtenfluss, Provider-Erweiterungen sowie Test- und Build-Prozesse.
+	</Card>
+	<Card title="Chrome und Firefox" icon="computer">
+		Die Extension wird mit Vite für beide Browser-Ziele gebaut und über `dist/chrome` bzw. `dist/firefox` bereitgestellt.
+	</Card>
+	<Card title="Provider-Auswahl" icon="server">
+		Unterstützt werden OpenAI, Anthropic, OpenRouter, Azure OpenAI, Ollama und LM Studio.
+	</Card>
+	<Card title="Nachvollziehbare Entscheidungen" icon="warning">
+		Unsichere oder fehlgeschlagene Entscheidungen landen in der Review-Queue statt ungeprüft verschoben zu werden.
+	</Card>
+</CardGrid>
+
+## Was diese Dokumentation abdeckt
+
+Die Benutzerdokumentation erklärt die tägliche Nutzung der Erweiterung: Installation, Provider-Konfiguration, Datenschutzentscheidungen und manuelle Nachsteuerung über die Review-Queue.
+
+Die Entwicklerdokumentation beschreibt das reale Laufzeitmodell des Projekts: `background`, `content`, `popup`, `options` und die Kernmodule unter `src/lib/`.
