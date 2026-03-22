@@ -14,6 +14,9 @@ export default defineConfig({
 			title: 'sort-my-bookmarks',
 			description: 'Benutzer- und Entwicklerdokumentation für die Browser-Erweiterung sort-my-bookmarks.',
 			tagline: 'Dokumentation für Nutzung, Betrieb und Weiterentwicklung.',
+			editLink: {
+				baseUrl: 'https://github.com/frankhildebrandt/sort-my-bookmarks/edit/main/docs/src/content/docs/',
+			},
 			locales: {
 				root: { label: 'Deutsch', lang: 'de' },
 				en: { label: 'English', lang: 'en' },
