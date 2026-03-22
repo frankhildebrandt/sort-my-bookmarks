@@ -2,8 +2,8 @@
 import { defineConfig } from 'astro/config';
 import starlight from '@astrojs/starlight';
 
-const site = process.env.DOCS_SITE_URL;
-const base = process.env.DOCS_BASE_PATH;
+const site = process.env.DOCS_SITE_URL ?? 'https://frankhildebrandt.github.io';
+const base = process.env.DOCS_BASE_PATH ?? '/sort-my-bookmarks';
 
 // https://astro.build/config
 export default defineConfig({
